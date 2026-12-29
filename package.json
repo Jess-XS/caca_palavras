@@ -1,0 +1,13 @@
+{
+  "name": "caca_palavras",
+  "version": "1.0.0",
+  "description": "Jogo Caça-Palavras em TypeScript com 3 níveis de dificuldade",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

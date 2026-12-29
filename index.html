@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caça-Palavras — TypeScript</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top-bar">
+        <div class="title-group">
+          <h1>Caça-Palavras</h1>
+          <p id="difficulty-desc" class="subtitle">Grade 8×8 • Horizontal e vertical</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span class="stat-label">Encontradas</span>
+            <span id="found-count" class="stat-value">0 / 6</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Tempo</span>
+            <span id="timer" class="stat-value">00:00</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="Controles do jogo">
+        <div class="difficulty-tabs" role="tablist" aria-label="Nível de dificuldade">
+          <button type="button" class="tab-btn active" data-difficulty="facil" role="tab" aria-selected="true">
+            Fácil
+          </button>
+          <button type="button" class="tab-btn" data-difficulty="medio" role="tab" aria-selected="false">
+            Médio
+          </button>
+          <button type="button" class="tab-btn" data-difficulty="dificil" role="tab" aria-selected="false">
+            Difícil
+          </button>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" id="hint-btn" class="btn btn-secondary">Dica</button>
+          <button type="button" id="new-game-btn" class="btn btn-primary">Novo Jogo</button>
+        </div>
+      </section>
+
+      <section class="game-layout">
+        <div class="board-card">
+          <div id="board" class="board" aria-label="Grade do caça-palavras"></div>
+        </div>
+
+        <aside class="words-card" aria-label="Lista de palavras">
+          <h2>Palavras</h2>
+          <ul id="word-list" class="word-list"></ul>
+          <p class="tip">Clique e arraste sobre as letras (horizontal, vertical ou diagonal conforme o nível).</p>
+        </aside>
+      </section>
+
+      <div id="win-banner" class="win-banner hidden" role="status" aria-live="polite">
+        <div class="win-content">
+          <strong id="win-title">Parabéns! Você encontrou todas as palavras!</strong>
+          <span id="win-subtitle"></span>
+        </div>
+        <button type="button" id="play-again-btn" class="btn btn-primary">Jogar Novo Tabuleiro</button>
+      </div>
+    </main>
+
+    <script src="./dist/main.js" defer></script>
+  </body>
+</html>
